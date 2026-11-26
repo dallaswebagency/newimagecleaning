@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Edmonton Cleaning Company | #1 Commercial &amp; Office Cleaners | New Image</title>
+<meta name="description" content="Edmonton Cleaning Company: Tired of unreliable commercial cleaners? New Image delivers top-rated office cleaning for 20+ years. Get a quote!">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,400..700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --lime:#D3DB2B; --lime-soft:#EEF2A6; --blue:#069CD4; --blue-ink:#06709A; --deep:#0A2F44; --deep-2:#0E3D57;
+  --graphite:#5E5D5E; --ink:#15252E; --muted:#4F5F68; --page:#F3F7F9; --mist:#E2EDF2; --card:#FFFFFF; --line:#D3E1E8;
+  --on-deep:#EAF4F8; --on-deep-muted:#A9C4D2;
+  --ff:"Archivo", "Helvetica Neue", Arial, sans-serif;
+  --sig:"Caveat", "Brush Script MT", cursive;
+  --wrap:1240px;
+  color-scheme:light;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){ --ink:#E8F1F5; --muted:#A9BDC7; --page:#0C1C25; --mist:#12293A; --card:#132632; --line:#22404F; --blue-ink:#4CC3EE; color-scheme:dark; }
+}
+:root[data-theme="dark"]{ --ink:#E8F1F5; --muted:#A9BDC7; --page:#0C1C25; --mist:#12293A; --card:#132632; --line:#22404F; --blue-ink:#4CC3EE; color-scheme:dark; }
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 90px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;font-family:var(--ff);font-stretch:100%;color:var(--ink);background:var(--page);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.wrap{width:min(var(--wrap),100% - 2.5rem);margin-inline:auto}
+h1,h2,h3,h4{margin:0;line-height:1.02;letter-spacing:-.01em}
+.display{font-weight:800;font-stretch:72%;letter-spacing:-.015em}
+p{margin:0}
+.btn{display:inline-flex;align-items:center;gap:.6rem;font:600 1rem/1 var(--ff);font-stretch:108%;padding:1.05rem 1.5rem;border-radius:999px;text-decoration:none;border:2px solid transparent;transition:transform .25s ease, background .25s ease, color .25s ease;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.btn-lime{background:var(--lime);color:#1B2A08}
+.btn-lime:hover{background:#E2EA4A}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-blue:hover{background:#0588B9}
+.btn-ghost{border-color:currentColor;color:var(--ink);background:transparent}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* top bar */
+.topbar{background:var(--deep);color:var(--on-deep);font-size:.875rem}
+.topbar .wrap{display:flex;gap:1.5rem;align-items:center;justify-content:space-between;min-height:42px;flex-wrap:wrap}
+.topbar a{text-decoration:none}
+.topbar a:hover{color:var(--lime)}
+.topbar .tb-left{display:flex;gap:1.5rem;flex-wrap:wrap}
+.topbar .tb-left span,.topbar .tb-left a{display:inline-flex;gap:.45rem;align-items:center}
+.topbar svg{width:15px;height:15px;color:var(--lime)}
+.topbar .dispatch{font-weight:700;color:var(--lime)}
+
+/* header */
+.header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--page) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s, box-shadow .3s}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--page)}
+.header.scrolled{border-color:var(--line);box-shadow:0 10px 30px -22px rgba(10,47,68,.45)}
+.header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:84px}
+.brand img{height:58px;width:auto}
+.nav{display:flex;gap:.25rem;align-items:center;list-style:none;margin:0;padding:0}
+.nav>li{position:relative}
+.nav>li>a,.nav>li>button{display:flex;align-items:center;gap:.3rem;padding:.6rem .85rem;border-radius:999px;text-decoration:none;font:500 .98rem var(--ff);color:var(--ink);background:none;border:0;cursor:pointer}
+.nav>li>a:hover,.nav>li>button:hover,.nav>li:focus-within>button{background:var(--mist)}
+.nav .current{background:var(--ink);color:var(--page)!important}
+.nav .chev{width:12px;height:12px;transition:transform .25s}
+.nav li:hover .chev,.nav li:focus-within .chev{transform:rotate(180deg)}
+.drop{position:absolute;top:calc(100% + 8px);left:0;min-width:250px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:.6rem;box-shadow:0 24px 50px -24px rgba(10,47,68,.4);opacity:0;visibility:hidden;transform:translateY(6px);transition:.22s ease;list-style:none;margin:0}
+.nav li:hover>.drop,.nav li:focus-within>.drop{opacity:1;visibility:visible;transform:none}
+.drop a{display:block;padding:.55rem .8rem;border-radius:10px;text-decoration:none;font-size:.95rem}
+.drop a:hover{background:var(--mist)}
+.drop .grp{font-size:.8rem;color:var(--muted);padding:.6rem .8rem .2rem;font-weight:600}
+.drop .sub a{padding-left:1.5rem;font-size:.9rem;color:var(--muted)}
+.head-cta{display:flex;align-items:center;gap:.75rem}
+.head-phone{display:flex;flex-direction:column;text-decoration:none;line-height:1.15;text-align:right}
+.head-phone small{color:var(--muted);font-size:.78rem}
+.head-phone b{font-stretch:110%;font-size:1.02rem}
+.menu-btn{display:none;background:var(--ink);color:var(--page);border:0;border-radius:999px;width:48px;height:48px;cursor:pointer}
+.menu-btn svg{width:22px;height:22px;margin:auto}
+
+/* hero */
+.hero{position:relative;padding:3.5rem 0 0;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.02fr 1fr;gap:3rem;align-items:center}
+.hero h1{font-size:clamp(2.7rem,5.6vw,5.4rem);font-weight:850;font-stretch:70%;line-height:.93;letter-spacing:-.02em}
+.hero h1 .line{display:block;overflow:hidden}
+.hero h1 .line>span{display:block;transform:translateY(105%);animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.08s}
+.hero h1 .line:nth-child(3)>span{animation-delay:.16s}
+.hero h1 .line:nth-child(4)>span{animation-delay:.24s}
+@keyframes rise{to{transform:none}}
+.hero-lede{margin-top:1.6rem;font-size:1.2rem;color:var(--muted);max-width:34ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.hero-proof{display:flex;align-items:center;gap:1rem;margin-top:2rem;font-size:.95rem;color:var(--muted)}
+.stars{display:flex;gap:2px;color:#E8B10E}
+.stars svg{width:18px;height:18px}
+
+/* cube visual */
+.cube{position:relative;aspect-ratio:1/1.02;max-width:620px;justify-self:end;width:100%}
+.cube .face-l{position:absolute;left:2%;top:6%;width:30%;height:82%;background:var(--lime);clip-path:polygon(0 12%,100% 0,100% 100%,0 90%);color:#1B2A08;display:flex;flex-direction:column;justify-content:flex-end;padding:0 0 22% 12%;animation:faceIn .9s cubic-bezier(.2,.8,.2,1) .2s both}
+.cube .face-l b{font-size:clamp(2.8rem,5.2vw,5rem);font-weight:900;font-stretch:62%;line-height:.8;letter-spacing:-.03em}
+.cube .face-l span{font-size:.95rem;font-weight:600;line-height:1.25;margin-top:.7rem;max-width:11ch}
+@keyframes faceIn{from{transform:translateX(30px);opacity:0}to{transform:none;opacity:1}}
+.cube .face-r{position:absolute;left:32%;top:6%;width:66%;height:82%;clip-path:polygon(0 0,100% 12%,100% 88%,0 100%);overflow:hidden;background:#cfe3ec}
+.cube .face-r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+.cube .fog{position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.78),rgba(226,237,242,.86));backdrop-filter:blur(6px) grayscale(.8);-webkit-backdrop-filter:blur(6px) grayscale(.8);clip-path:inset(0 0 0 0);animation:clear 2.1s cubic-bezier(.65,0,.35,1) .6s forwards}
+.cube .blade{position:absolute;top:-5%;bottom:-5%;left:0;width:14px;background:linear-gradient(var(--lime) 0 50%,var(--blue) 50% 100%);box-shadow:0 0 0 4px rgba(255,255,255,.65),0 0 40px rgba(6,156,212,.45);border-radius:8px;transform:translateX(-30px);animation:sweep 2.1s cubic-bezier(.65,0,.35,1) .6s forwards}
+@keyframes clear{to{clip-path:inset(0 0 0 100%)}}
+@keyframes sweep{0%{transform:translateX(-30px);opacity:1}92%{opacity:1}100%{transform:translateX(calc(var(--fw) + 10px));opacity:0}}
+.cube .orbit{position:absolute;left:-4%;right:-2%;bottom:-3%;height:28%;pointer-events:none}
+.cube .orbit ellipse{fill:none;stroke:var(--graphite);stroke-width:9;stroke-linecap:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.4s ease .9s forwards;opacity:.9}
+@keyframes draw{to{stroke-dashoffset:0}}
+.cube .spark{position:absolute;width:26px;height:26px;color:#fff;opacity:0;animation:spark 1.6s ease forwards}
+.cube .spark.s1{right:14%;top:20%;animation-delay:2.5s}
+.cube .spark.s2{right:36%;top:58%;animation-delay:2.8s;width:18px;height:18px}
+@keyframes spark{0%{opacity:0;transform:scale(.2) rotate(0)}40%{opacity:1;transform:scale(1.15) rotate(40deg)}100%{opacity:.95;transform:scale(1) rotate(90deg)}}
+@keyframes pop{from{opacity:0;transform:scale(.7) translateY(20px)}to{opacity:1;transform:none}}
+
+/* promise strip */
+.promise{margin-top:3.5rem;background:var(--card);border:1px solid var(--line);border-radius:26px;display:grid;grid-template-columns:repeat(4,1fr);position:relative;z-index:2}
+.promise div{padding:1.4rem 1.5rem;display:flex;gap:.9rem;align-items:flex-start}
+.promise div+div{border-left:1px solid var(--line)}
+.promise .ic{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--mist);color:var(--blue-ink)}
+.promise .ic svg{width:22px;height:22px}
+.promise b{display:block;font-size:1.02rem;font-stretch:92%;line-height:1.2}
+.promise small{color:var(--muted);font-size:.88rem;line-height:1.4;display:block;margin-top:.2rem}
+
+/* marquee */
+.marquee{margin-top:4rem;border-block:1px solid var(--line);overflow:hidden;padding:1.1rem 0;--gap:2.5rem}
+.marquee-track{display:flex;gap:var(--gap);width:max-content;animation:slide 38s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track span{font-size:clamp(1.4rem,2.4vw,2rem);font-weight:700;font-stretch:75%;white-space:nowrap;display:flex;align-items:center;gap:var(--gap);color:var(--ink)}
+.marquee-track span:not(.logo-chip)::after{content:"";width:22px;height:18px;flex:none;background:linear-gradient(90deg,var(--lime) 50%,var(--blue) 50%);clip-path:polygon(0 15%,50% 0,100% 15%,100% 100%,50% 85%,0 100%)}
+@keyframes slide{to{transform:translateX(calc(-50% - var(--gap)/2))}}
+
+/* sections */
+section{position:relative}
+.pad{padding:7rem 0}
+.h2{font-size:clamp(2.2rem,4.2vw,3.8rem);font-weight:850;font-stretch:72%;line-height:.98;letter-spacing:-.015em}
+.lead{font-size:1.15rem;color:var(--muted);max-width:56ch}
+
+/* why */
+.why-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:5rem;align-items:start}
+.why-photo{position:sticky;top:120px}
+.why-photo .frame{border-radius:30px;overflow:hidden;aspect-ratio:4/5;position:relative}
+.why-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.why-photo .tag{position:absolute;right:-1.5rem;top:2rem;background:var(--lime);color:#1B2A08;border-radius:16px;padding:.9rem 1.1rem;font-weight:700;font-stretch:88%;line-height:1.2;max-width:15ch;transform:rotate(3deg);box-shadow:0 18px 30px -18px rgba(0,0,0,.45)}
+.why-photo .cap{margin-top:1rem;color:var(--muted);font-size:.95rem;max-width:44ch}
+.why h2 small{display:block;font-size:.42em;font-weight:600;font-stretch:100%;letter-spacing:0;color:var(--blue-ink);margin-top:1rem;line-height:1.25}
+.why .lead{margin-top:1.5rem}
+.sectors{margin-top:1.6rem;padding:1rem 1.2rem;border-radius:16px;background:var(--mist);font-size:1rem}
+.sectors b{font-stretch:90%}
+.reasons{list-style:none;margin:2.5rem 0 0;padding:0;border-top:1px solid var(--line)}
+.reasons li{display:grid;grid-template-columns:56px 1fr;gap:1.2rem;padding:1.4rem 0;border-bottom:1px solid var(--line);transition:background .3s}
+.reasons .ri{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--card);border:1px solid var(--line);color:var(--blue-ink);transition:background .3s,color .3s,transform .3s}
+.reasons li:hover .ri{background:var(--lime);color:#1B2A08;transform:rotate(-6deg)}
+.reasons .ri svg{width:26px;height:26px}
+.reasons h3{font-size:1.25rem;font-stretch:88%;font-weight:750;margin-bottom:.3rem}
+.reasons p{color:var(--muted);font-size:1rem}
+.why .btn{margin-top:2.2rem}
+
+/* services */
+.services{background:var(--deep);color:var(--on-deep);overflow:hidden}
+.services .orbit-bg{position:absolute;right:-12%;top:-10%;width:70%;opacity:.12;pointer-events:none}
+.services .orbit-bg ellipse{fill:none;stroke:var(--blue);stroke-width:2}
+.svc-head{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end;margin-bottom:3.5rem}
+.svc-head p{color:var(--on-deep-muted);font-size:1.12rem;max-width:50ch}
+.svc{display:grid;grid-template-columns:.85fr 1.15fr;gap:2.5rem;align-items:stretch}
+.svc-tabs{display:flex;flex-direction:column;gap:.6rem}
+.svc-tab{all:unset;cursor:pointer;display:grid;grid-template-columns:1fr auto;align-items:center;gap:1rem;padding:1.4rem 1.5rem;border-radius:20px;border:1px solid rgba(169,196,210,.22);transition:background .3s,border-color .3s,color .3s;color:var(--on-deep)}
+.svc-tab:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.svc-tab span{font-size:clamp(1.35rem,2.1vw,1.8rem);font-weight:750;font-stretch:78%;line-height:1.1}
+.svc-tab i{width:40px;height:40px;border-radius:50%;border:1px solid rgba(169,196,210,.35);display:grid;place-items:center;transition:transform .3s,background .3s}
+.svc-tab i svg{width:18px;height:18px}
+.svc-tab:hover{border-color:rgba(211,219,43,.6)}
+.svc-tab[aria-selected="true"]{background:var(--lime);border-color:var(--lime);color:#1B2A08}
+.svc-tab[aria-selected="true"] i{background:#1B2A08;color:var(--lime);border-color:transparent;transform:rotate(-45deg)}
+.svc-panel{position:relative;border-radius:28px;overflow:hidden;min-height:520px;background:var(--deep-2)}
+.svc-pane{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;opacity:0;visibility:hidden;transition:opacity .5s ease,visibility .5s}
+.svc-pane.on{opacity:1;visibility:visible}
+.svc-pane img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.svc-pane.on img{transform:scale(1)}
+.svc-pane::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,47,68,0) 30%,rgba(10,47,68,.92) 85%)}
+.svc-pane .txt{position:relative;z-index:1;padding:2.2rem;max-width:60ch}
+.svc-pane h3{font-size:2rem;font-weight:800;font-stretch:75%;margin-bottom:.7rem;color:#fff}
+.svc-pane p{color:#D7E7EE}
+.svc-pane a{margin-top:1.3rem;color:var(--lime);font-weight:650;display:inline-flex;gap:.5rem;align-items:center;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:2px}
+.svc-note{margin-top:2.5rem;padding-top:2rem;border-top:1px solid rgba(169,196,210,.2);display:flex;justify-content:space-between;gap:2rem;align-items:center;flex-wrap:wrap}
+.svc-note p{font-size:1.2rem;max-width:62ch;color:var(--on-deep)}
+
+/* reviews */
+.rev-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:4rem;align-items:start}
+.rev-intro{position:sticky;top:120px}
+.rev-intro .lead{margin-top:1.4rem}
+.rev-score{display:flex;align-items:center;gap:1rem;margin-top:2rem;padding:1.1rem 1.3rem;background:var(--card);border:1px solid var(--line);border-radius:18px;width:max-content;max-width:100%}
+.rev-score b{font-size:2.2rem;font-stretch:70%;font-weight:850;line-height:1}
+.rev-score small{display:block;color:var(--muted);font-size:.85rem}
+.rev-ctrl{display:flex;gap:.6rem;margin-top:2rem;flex-wrap:wrap}
+.rev-ctrl button{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;display:grid;place-items:center;transition:background .25s,color .25s}
+.rev-ctrl button:hover{background:var(--ink);color:var(--page)}
+.rev-ctrl svg{width:20px;height:20px}
+.rev-rail{display:flex;align-items:stretch;gap:1.2rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.4rem .2rem 1.5rem;scrollbar-width:thin}
+.rev{flex:0 0 min(400px,84%);scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:2rem;display:flex;flex-direction:column;gap:1.4rem;text-decoration:none;color:var(--ink);transition:transform .3s,border-color .3s}
+.rev:hover{transform:translateY(-4px);border-color:var(--blue)}
+.rev blockquote{margin:0;font-size:1.08rem;line-height:1.55}
+.rev .who{margin-top:auto;display:flex;align-items:center;gap:.8rem}
+.rev .av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:750;background:var(--mist);color:var(--blue-ink);font-size:.95rem;flex:none}
+.rev .who b{display:block;font-size:1rem}
+.rev .who small{color:var(--muted);font-size:.82rem}
+.rev.feature{background:var(--blue);border-color:var(--blue);color:#fff}
+.rev.feature .av{background:var(--lime);color:#1B2A08}
+.rev.feature small{color:#DFF3FB}
+.rev.lime{background:var(--lime-soft);border-color:#DCE37A;color:#1F2A10}
+.rev.lime small{color:#4B5520}
+
+/* clients */
+.clients{padding:4rem 0 5rem;border-top:1px solid var(--line)}
+.clients-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:2rem}
+.clients-head h2{font-size:clamp(1.6rem,2.6vw,2.3rem);font-weight:800;font-stretch:78%}
+.clients-head p{color:var(--muted);max-width:56ch}
+.logos{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);--gap:1rem}
+.logos .marquee-track{animation-duration:46s;animation-direction:reverse}
+.logo-chip{display:flex;align-items:center;justify-content:center;min-width:210px;height:92px;padding:0 1.6rem;background:var(--card);border:1px solid var(--line);border-radius:18px;font-weight:700;font-stretch:85%;font-size:1.15rem;color:var(--graphite);white-space:nowrap;filter:grayscale(1);transition:filter .3s,color .3s}
+.logo-chip:hover{color:var(--blue-ink);filter:none}
+
+/* guarantees */
+.guar{background:#0575A3;color:#fff;overflow:hidden}
+.guar-top{display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center}
+.guar-top p{color:#E3F5FC;font-size:1.15rem;margin-top:1.2rem;max-width:52ch}
+.seal{width:190px;height:190px;position:relative;flex:none}
+.seal svg.ring{width:100%;height:100%;animation:spin 22s linear infinite}
+.seal text{font:700 12.5px var(--ff);fill:#fff}
+.seal .core{position:absolute;inset:24%;border-radius:50%;background:var(--lime);display:grid;place-items:center;color:#1B2A08;text-align:center;font-weight:850;font-stretch:70%;font-size:1.6rem;line-height:.9}
+.seal .core small{display:block;font-size:.65rem;font-weight:600;font-stretch:100%;letter-spacing:0}
+@keyframes spin{to{transform:rotate(360deg)}}
+.guar-list{display:grid;grid-template-columns:repeat(5,1fr);margin-top:4rem;border-top:1px solid rgba(255,255,255,.35)}
+.guar-list div{padding:2rem 1.6rem 0 0}
+.guar-list div+div{padding-left:1.6rem;border-left:1px solid rgba(255,255,255,.35)}
+.guar-list .gi{width:50px;height:50px;border-radius:50%;background:#fff;color:var(--blue-ink);display:grid;place-items:center;margin-bottom:1.2rem}
+.guar-list .gi svg{width:24px;height:24px}
+.guar-list h3{font-size:1.3rem;font-weight:800;font-stretch:80%;margin-bottom:.6rem}
+.guar-list p{font-size:.98rem;color:#E3F5FC}
+
+/* owner */
+.owner-card{display:grid;grid-template-columns:1.15fr .85fr;gap:0;border-radius:32px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.owner-letter{padding:4rem}
+.owner-letter .h2{font-size:clamp(2rem,3.4vw,3rem)}
+.owner-letter .q{font-size:1.35rem;font-weight:600;font-stretch:92%;line-height:1.4;margin:2rem 0 1.4rem;padding-left:1.3rem;border-left:5px solid var(--lime)}
+.owner-letter p+p{margin-top:1rem}
+.owner-letter p{color:var(--muted);max-width:62ch}
+.sig{margin-top:2rem;display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}
+.sig .name{font-family:var(--sig);font-size:2.6rem;color:var(--blue-ink);line-height:1}
+.sig small{display:block;color:var(--muted);font-size:.9rem}
+.owner-side{position:relative;background:var(--deep);color:var(--on-deep);padding:3rem;display:flex;flex-direction:column;justify-content:center;gap:2rem;overflow:hidden}
+.owner-side .mini-cube{width:min(260px,70%);animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px) rotate(-1.5deg)}}
+.owner-side>*{position:relative}
+.owner-side h3{font-size:1.9rem;font-weight:800;font-stretch:76%;line-height:1.05}
+.owner-side p{color:var(--on-deep-muted)}
+.owner-side .btns{display:flex;flex-direction:column;gap:.7rem;align-items:flex-start}
+.owner-side .btn-ghost{color:var(--on-deep)}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:4rem;align-items:start}
+.faq-side .lead{margin-top:1.4rem}
+.faq-side .photo{margin-top:2rem;border-radius:24px;overflow:hidden;aspect-ratio:16/10}
+.faq-side .photo img{width:100%;height:100%;object-fit:cover}
+.faq-side .photo-cap{font-size:.9rem;color:var(--muted);margin-top:.7rem}
+.acc{display:flex;flex-direction:column;gap:.7rem}
+.acc details{background:var(--card);border:1px solid var(--line);border-radius:20px;transition:border-color .3s}
+.acc details[open]{border-color:var(--blue)}
+.acc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:1.3rem 1.5rem;font-weight:700;font-size:1.08rem;font-stretch:92%}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--mist);position:relative;transition:background .3s,transform .35s}
+.acc summary i::before,.acc summary i::after{content:"";position:absolute;left:50%;top:50%;width:13px;height:2px;background:var(--ink);transform:translate(-50%,-50%)}
+.acc summary i::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .35s}
+.acc details[open] summary i{background:var(--lime);transform:rotate(180deg)}
+.acc details[open] summary i::after{transform:translate(-50%,-50%) rotate(0)}
+.acc .ans{padding:0 1.5rem 1.4rem;color:var(--muted)}
+.acc .ans a{color:var(--blue-ink)}
+.faq-more{margin-top:1.4rem;display:inline-flex;font-weight:650;color:var(--blue-ink)}
+
+/* area */
+.area{background:var(--mist)}
+.area-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.area .lead{margin-top:1.4rem}
+.towns{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2rem;list-style:none;padding:0}
+.towns a{display:inline-block;padding:.6rem 1.05rem;border-radius:999px;background:var(--card);border:1px solid var(--line);text-decoration:none;font-weight:600;font-size:.95rem;transition:background .25s,border-color .25s}
+.towns a:hover,.towns a.hl{background:var(--lime);border-color:var(--lime);color:#1B2A08}
+.map{width:100%;max-width:560px;justify-self:center}
+.map .ring{fill:none;stroke:var(--blue);stroke-opacity:.35;stroke-width:1.5;stroke-dasharray:4 7}
+.map .ring.r2{animation:spin 80s linear infinite;transform-origin:280px 260px}
+.map .link{stroke:var(--graphite);stroke-opacity:.35;stroke-width:1.5}
+.map .dot{fill:var(--card);stroke:var(--blue);stroke-width:3;transition:fill .25s,r .25s}
+.map g.town{cursor:pointer}
+.map g.town:hover .dot,.map g.town.hl .dot{fill:var(--lime);stroke:var(--deep)}
+.map text{font:600 15px var(--ff);fill:var(--ink)}
+.map .base text.b{font-size:12px;fill:var(--blue-ink)}
+.map .pulse{fill:var(--blue);opacity:.35;transform-origin:center;transform-box:fill-box;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{from{transform:scale(.6);opacity:.5}to{transform:scale(2.4);opacity:0}}
+
+/* cta */
+.cta{padding:0 0 6rem;background:var(--mist)}
+.cta-box{position:relative;border-radius:34px;overflow:hidden;background:var(--deep);color:#fff;padding:4.5rem 4rem;display:grid;grid-template-columns:1.3fr auto;gap:2.5rem;align-items:center}
+.cta-box img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.18;z-index:0}
+.cta-box::before{content:"";position:absolute;z-index:1;left:-70px;top:-50px;width:220px;height:260px;background:var(--lime);clip-path:polygon(0 15%,100% 0,100% 85%,0 100%);opacity:.95;transform:rotate(-8deg)}
+.cta-box>*:not(img){position:relative;z-index:2}
+.cta-box h2{font-size:clamp(2rem,3.8vw,3.4rem);font-weight:850;font-stretch:72%;line-height:1;max-width:20ch;padding-left:6rem}
+.cta-box p{margin-top:1.2rem;color:#D7E7EE;max-width:52ch;padding-left:6rem}
+.cta-box .acts{display:flex;flex-direction:column;gap:.8rem}
+.cta-box .btn-ghost{color:#fff}
+
+/* footer */
+.footer{background:var(--deep);color:var(--on-deep);padding:5rem 0 0}
+.f-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.1fr;gap:3rem}
+.f-brand img{height:62px;width:auto}
+.f-brand p{color:var(--on-deep-muted);margin-top:1.3rem;font-size:.97rem;max-width:40ch}
+.f-brand .base{margin-top:1rem;color:var(--on-deep);font-weight:600;font-size:.95rem}
+.accred{margin-top:1.6rem}
+.accred small{color:var(--on-deep-muted);font-size:.85rem}
+.accred div{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}
+.accred span{border:1px solid rgba(169,196,210,.35);border-radius:999px;padding:.4rem .8rem;font-size:.85rem}
+.footer h4{font-size:1rem;font-stretch:100%;color:var(--lime);margin-bottom:1.1rem;font-weight:700}
+.footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.55rem}
+.footer ul a{text-decoration:none;color:var(--on-deep-muted);font-size:.95rem}
+.footer ul a:hover{color:#fff}
+.f-contact a{display:block;text-decoration:none;font-weight:700;font-size:1.1rem;color:#fff}
+.f-contact small{display:block;color:var(--on-deep-muted);font-size:.82rem;margin-top:1rem}
+.f-contact small:first-of-type{margin-top:0}
+.f-bottom{margin-top:4rem;border-top:1px solid rgba(169,196,210,.2);padding:1.4rem 0 1.6rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.88rem;color:var(--on-deep-muted)}
+.f-bottom a{color:var(--on-deep);text-decoration:none}
+.f-bottom a:hover{color:var(--lime)}
+.f-bottom .links{display:flex;gap:1.4rem;flex-wrap:wrap}
+.f-bottom .credit a{color:var(--lime);font-weight:600}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* mobile menu */
+.mnav{position:fixed;inset:0;z-index:80;background:var(--deep);color:var(--on-deep);padding:calc(env(safe-area-inset-top,0px) + 1.2rem) 1.5rem 2rem;overflow-y:auto;transform:translateX(100%);transition:transform .4s cubic-bezier(.7,0,.2,1)}
+.mnav.open{transform:none}
+.mnav .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:2rem}
+.mnav .top img{height:46px}
+.mnav .x{background:var(--lime);color:#1B2A08;border:0;border-radius:50%;width:46px;height:46px;cursor:pointer;font-size:1.4rem}
+.mnav a{display:block;text-decoration:none;padding:.55rem 0;font-size:1.05rem}
+.mnav .big{font-size:1.7rem;font-weight:800;font-stretch:75%;padding:.6rem 0;border-bottom:1px solid rgba(169,196,210,.2)}
+.mnav .sub{padding-left:1rem;color:var(--on-deep-muted)}
+.mnav .btn{margin-top:1.6rem}
+
+@media (max-width:1100px){
+  .nav,.head-phone{display:none}
+  .menu-btn{display:grid}
+  .hero-grid,.why-grid,.svc,.svc-head,.rev-grid,.faq-grid,.area-grid,.owner-card,.guar-top{grid-template-columns:1fr}
+  .cube{justify-self:center;max-width:560px}
+  .why-photo,.rev-intro{position:relative;top:0}
+  .why-photo .tag{right:1rem}
+  .promise{grid-template-columns:1fr 1fr}
+  .promise div:nth-child(3){border-left:0}
+  .promise div:nth-child(n+3){border-top:1px solid var(--line)}
+  .guar-list{grid-template-columns:1fr 1fr}
+  .guar-list div,.guar-list div+div{padding:2rem 1.2rem 1rem 0;border-left:0;border-top:1px solid rgba(255,255,255,.25)}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .cta-box{grid-template-columns:1fr;padding:3.5rem 2rem}
+  .cta-box h2,.cta-box p{padding-left:0}
+  .cta-box::before{width:150px;height:150px;left:auto;right:-40px;top:-40px}
+}
+@media (max-width:640px){
+  .topbar .tb-left .email{display:none}
+  .pad{padding:4.5rem 0}
+  .brand img{height:46px}
+  .head-cta .btn{display:none}
+  .promise{grid-template-columns:1fr}
+  .promise div+div{border-left:0;border-top:1px solid var(--line)}
+  .guar-list{grid-template-columns:1fr}
+  .f-grid{grid-template-columns:1fr}
+  .owner-letter,.owner-side{padding:2rem}
+  .cube .face-l{padding:0 0 22% 9%}
+  .cube .face-l span{font-size:.72rem}
+  .cube .face-l b{font-size:2.4rem}
+  .svc-panel{min-height:440px}
+  .seal{width:150px;height:150px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></g></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6"/></g></symbol>
+    <symbol id="i-clip" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></g></symbol>
+    <symbol id="i-tools" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></g></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></g></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2H2v10l9.3 9.3a1 1 0 0 0 1.4 0l8.6-8.6a1 1 0 0 0 0-1.4Z"/><circle cx="7" cy="7" r="1.5"/></g></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></g></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-badge" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.2 17 22l-5-3-5 3 1.5-8.8"/></g></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10 12 3l9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></g></symbol>
+  </defs>
+</svg>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="tb-left">
+      <span><svg><use href="#i-pin"/></svg>Base: Beaumont, AB</span>
+      <a class="email" href="mailto:info@newimagecleaning.ca"><svg><use href="#i-mail"/></svg>info@newimagecleaning.ca</a>
+    </div>
+    <a class="dispatch" href="tel:780-966-1163">Call Dispatch: 780-966-1163</a>
+  </div>
+</div>
+
+<header class="header" id="top">
+  <div class="wrap">
+    <a class="brand" href="https://newimagecleaning.ca/" aria-label="New Image Commercial Cleaning home"><img src="images/logo.png" alt="New Image Commercial Cleaning Services" width="450" height="150"></a>
+    <nav aria-label="Main">
+      <ul class="nav">
+        <li><a class="current" href="https://newimagecleaning.ca/">Home</a></li>
+        <li><button aria-haspopup="true">Services <svg class="chev"><use href="#i-chev"/></svg></button>
+          <ul class="drop">
+            <li class="grp">Commercial</li>
+            <li><a href="https://newimagecleaning.ca/commercial-cleaning-services/">Commercial Cleaning</a></li>
+            <li><a href="https://newimagecleaning.ca/office-cleaning-services/">Office Cleaning</a></li>
+            <li><a href="https://newimagecleaning.ca/janitorial-cleaning-services/">Janitorial Services</a></li>
+            <li class="grp">Residential</li>
+            <li><a href="https://newimagecleaning.ca/residential-carpet-cleaning/">Residential Cleaning</a></li>
+          </ul>
+        </li>
+        <li><button aria-haspopup="true">About Us <svg class="chev"><use href="#i-chev"/></svg></button>
+          <ul class="drop">
+            <li><a href="https://newimagecleaning.ca/about/">Our Company</a></li>
+            <li><a href="https://newimagecleaning.ca/where-we-work/">Where We Work</a></li>
+            <li class="sub"><a href="https://newimagecleaning.ca/where-we-work/edmonton/">Edmonton</a></li>
+            <li class="sub"><a href="https://newimagecleaning.ca/where-we-work/leduc/">Leduc</a></li>
+            <li class="sub"><a href="https://newimagecleaning.ca/where-we-work/st-albert/">St. Albert</a></li>
+            <li class="sub"><a href="https://newimagecleaning.ca/where-we-work/sherwood-park/">Sherwood Park</a></li>
+            <li class="sub"><a href="https://newimagecleaning.ca/where-we-work/spruce-grove/">Spruce Grove</a></li>
+            <li class="sub"><a href="https://newimagecleaning.ca/where-we-work/devon/">Devon</a></li>
+            <li><a href="https://newimagecleaning.ca/reviews/">Reviews &amp; Case Studies</a></li>
+          </ul>
+        </li>
+        <li><a href="https://newimagecleaning.ca/careers/">Careers</a></li>
+        <li><a href="https://newimagecleaning.ca/frequently-asked-questions/">FAQ</a></li>
+        <li><a href="https://newimagecleaning.ca/blog/">Blog</a></li>
+      </ul>
+    </nav>
+    <div class="head-cta">
+      <a class="head-phone" href="tel:780-966-1163"><small>Call dispatch</small><b>780-966-1163</b></a>
+      <a class="btn btn-lime" href="https://newimagecleaning.ca/get-a-quote/">Request Proposal</a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="mnav" id="mnav" aria-hidden="true">
+  <div class="top"><img src="images/logo-white.png" alt="New Image Commercial Cleaning Services"><button class="x" aria-label="Close menu">&times;</button></div>
+  <a class="big" href="https://newimagecleaning.ca/">Home</a>
+  <a class="big" href="https://newimagecleaning.ca/services/">Services</a>
+  <a class="sub" href="https://newimagecleaning.ca/commercial-cleaning-services/">Commercial Cleaning</a>
+  <a class="sub" href="https://newimagecleaning.ca/office-cleaning-services/">Office Cleaning</a>
+  <a class="sub" href="https://newimagecleaning.ca/janitorial-cleaning-services/">Janitorial Services</a>
+  <a class="sub" href="https://newimagecleaning.ca/residential-carpet-cleaning/">Residential Cleaning</a>
+  <a class="big" href="https://newimagecleaning.ca/about/">About Us</a>
+  <a class="sub" href="https://newimagecleaning.ca/where-we-work/">All Service Areas</a>
+  <a class="sub" href="https://newimagecleaning.ca/reviews/">Reviews</a>
+  <a class="big" href="https://newimagecleaning.ca/careers/">Careers</a>
+  <a class="big" href="https://newimagecleaning.ca/frequently-asked-questions/">FAQ</a>
+  <a class="big" href="https://newimagecleaning.ca/blog/">Blog</a>
+  <a class="btn btn-lime" href="https://newimagecleaning.ca/get-a-quote/">Request Proposal</a>
+  <a class="btn btn-ghost" style="color:#fff;margin-left:.4rem" href="tel:780-966-1163"><svg><use href="#i-phone"/></svg>780-966-1163</a>
+</div>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <h1>
+          <span class="line"><span>The most reliable</span></span>
+          <span class="line"><span>Edmonton cleaning</span></span>
+          <span class="line"><span>company for commercial</span></span>
+          <span class="line"><span>workspaces.</span></span>
+        </h1>
+        <p class="hero-lede">Custom cleaning solutions for offices, retail and more. Book your free estimate.</p>
+        <div class="hero-actions">
+          <a class="btn btn-blue" href="https://newimagecleaning.ca/get-a-quote/">Get your free quote today <svg><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost" href="tel:780-966-1163"><svg><use href="#i-phone"/></svg>780-966-1163</a>
+        </div>
+        <div class="hero-proof">
+          <div class="stars" aria-label="5 star reviews"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+          <span>Trusted by businesses across Greater Edmonton</span>
+        </div>
+      </div>
+      <div class="cube" aria-hidden="true">
+        <div class="face-l"><b>20+</b><span>years of commercial cleaning</span></div>
+        <div class="face-r" id="faceR">
+          <img src="images/hero-office-corridor.webp" alt="" fetchpriority="high">
+          <div class="fog"></div>
+          <div class="blade"></div>
+          <svg class="spark s1"><use href="#i-spark"/></svg>
+          <svg class="spark s2"><use href="#i-spark"/></svg>
+        </div>
+        <svg class="orbit" viewBox="0 0 640 190" preserveAspectRatio="none"><ellipse cx="320" cy="95" rx="305" ry="78" transform="rotate(-4 320 95)"/></svg>
+      </div>
+    </div>
+
+    <div class="promise">
+      <div><span class="ic"><svg><use href="#i-badge"/></svg></span><p><b>100% satisfaction guarantee</b><small>Your business, our priority</small></p></div>
+      <div><span class="ic"><svg><use href="#i-leaf"/></svg></span><p><b>Eco-friendly &amp; safe products</b><small>For a healthier workspace</small></p></div>
+      <div><span class="ic"><svg><use href="#i-clip"/></svg></span><p><b>Free on-site estimates</b><small>We come to you</small></p></div>
+      <div><span class="ic"><svg><use href="#i-tools"/></svg></span><p><b>Custom cleaning solutions</b><small>Tailored to your needs</small></p></div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-label="Properties we clean">
+    <div class="marquee-track">
+      <span>Office space</span><span>Multifamily common areas</span><span>Retail</span><span>Financial</span><span>Healthcare</span><span>Education</span><span>Energy &amp; utility</span><span>Church buildings</span><span>Government offices</span><span>Specialty industries</span>
+      <span aria-hidden="true">Office space</span><span aria-hidden="true">Multifamily common areas</span><span aria-hidden="true">Retail</span><span aria-hidden="true">Financial</span><span aria-hidden="true">Healthcare</span><span aria-hidden="true">Education</span><span aria-hidden="true">Energy &amp; utility</span><span aria-hidden="true">Church buildings</span><span aria-hidden="true">Government offices</span><span aria-hidden="true">Specialty industries</span>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="pad why">
+  <div class="wrap why-grid">
+    <div class="why-photo rv">
+      <div class="frame"><img src="images/team-cleaning-stairs.webp" alt="New Image Commercial Cleaning crew vacuuming and wiping a commercial stairwell in Edmonton" loading="lazy"></div>
+      <div class="tag">Strict quality control on every visit</div>
+    </div>
+    <div>
+      <h2 class="h2 rv">We master workspaces, not houses.<small>Specialized commercial cleaning built for Edmonton’s business leaders.</small></h2>
+      <p class="lead rv">We deliver personalized cleaning solutions backed by our strict quality control program. To ensure a clean and healthy commercial space, we use only the best tools and environmentally conscious cleaning products.</p>
+      <p class="sectors rv"><b>Comprehensive commercial cleaning</b> for offices, retail stores, government offices and medical facilities.</p>
+      <ul class="reasons">
+        <li class="rv"><span class="ri"><svg><use href="#i-sparkle"/></svg></span><div><h3>Reliable cleaning services</h3><p>Thorough and meticulous janitorial and commercial cleaning with every visit.</p></div></li>
+        <li class="rv"><span class="ri"><svg><use href="#i-tag"/></svg></span><div><h3>Fair &amp; transparent pricing</h3><p>Competitive rates and upfront pricing, with no surprises.</p></div></li>
+        <li class="rv"><span class="ri"><svg><use href="#i-cal"/></svg></span><div><h3>Flexible scheduling</h3><p>A tailored cleaning schedule built to accommodate your business needs.</p></div></li>
+        <li class="rv"><span class="ri"><svg><use href="#i-chat"/></svg></span><div><h3>Open &amp; responsive communication</h3><p>Regular updates and ongoing communication for peace of mind.</p></div></li>
+        <li class="rv"><span class="ri"><svg><use href="#i-leaf"/></svg></span><div><h3>Eco-friendly cleaning products</h3><p>Green cleaning for a healthier environment, both at your office space and for the planet.</p></div></li>
+        <li class="rv"><span class="ri"><svg><use href="#i-shield"/></svg></span><div><h3>Security and professionalism you can trust</h3><p>Fully trained and uniformed personnel, with a staff vetting process to ensure integrity and professionalism.</p></div></li>
+      </ul>
+      <a class="btn btn-blue rv" href="https://newimagecleaning.ca/get-a-quote/">Schedule your office cleaning consultation</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="pad services" id="services">
+  <svg class="orbit-bg" viewBox="0 0 800 800" aria-hidden="true"><ellipse cx="400" cy="400" rx="380" ry="150" transform="rotate(-18 400 400)"/><ellipse cx="400" cy="400" rx="300" ry="110" transform="rotate(-18 400 400)"/><ellipse cx="400" cy="400" rx="220" ry="72" transform="rotate(-18 400 400)"/></svg>
+  <div class="wrap">
+    <div class="svc-head">
+      <h2 class="h2 rv">Cleaning services for every kind of workspace.</h2>
+      <p class="rv">Transform your Edmonton business with the unrivaled expertise of New Image Commercial Cleaning. Elevate your first impression with our top-rated commercial cleaning services.</p>
+    </div>
+    <div class="svc">
+      <div class="svc-tabs" role="tablist" aria-label="Our services">
+        <button class="svc-tab" role="tab" aria-selected="true" aria-controls="p1" id="t1"><span>Commercial cleaning</span><i><svg><use href="#i-arrow"/></svg></i></button>
+        <button class="svc-tab" role="tab" aria-selected="false" aria-controls="p2" id="t2" tabindex="-1"><span>Office cleaning</span><i><svg><use href="#i-arrow"/></svg></i></button>
+        <button class="svc-tab" role="tab" aria-selected="false" aria-controls="p3" id="t3" tabindex="-1"><span>Janitorial services</span><i><svg><use href="#i-arrow"/></svg></i></button>
+        <button class="svc-tab" role="tab" aria-selected="false" aria-controls="p4" id="t4" tabindex="-1"><span>Residential carpet cleaning</span><i><svg><use href="#i-arrow"/></svg></i></button>
+      </div>
+      <div class="svc-panel">
+        <article class="svc-pane on" role="tabpanel" id="p1" aria-labelledby="t1">
+          <img src="images/commercial-hallway.webp" alt="Clean commercial hallway with polished wood-look floors" loading="lazy">
+          <div class="txt"><h3>Commercial cleaning services</h3><p>Provide exceptional cleanliness for your staff and clients with our professional Edmonton commercial cleaning services. Our experienced cleaning specialists leave no surface untouched, creating a hygienic, productive, and welcoming workspace.</p><a href="https://newimagecleaning.ca/commercial-cleaning-services/">Explore commercial cleaning <svg width="18" height="18"><use href="#i-arrow"/></svg></a></div>
+        </article>
+        <article class="svc-pane" role="tabpanel" id="p2" aria-labelledby="t2">
+          <img src="images/office-workspace.webp" alt="Tidy open-plan office with cleaned workstations" loading="lazy">
+          <div class="txt"><h3>Office cleaning services</h3><p>Boost productivity with a spotless workplace environment. We tailor our cleaning solutions to match your schedule and needs. From single offices to large professional offices we offer scheduled packages that fit your needs.</p><a href="https://newimagecleaning.ca/office-cleaning-services/">Explore office cleaning <svg width="18" height="18"><use href="#i-arrow"/></svg></a></div>
+        </article>
+        <article class="svc-pane" role="tabpanel" id="p3" aria-labelledby="t3">
+          <img src="images/janitorial-dusting.webp" alt="Janitorial specialist dusting surfaces with gloved hand" loading="lazy">
+          <div class="txt"><h3>Janitorial services</h3><p>Maintain cleanliness, safety, and a professional appearance in your publicly trafficked space. Our janitorial specialists offer meticulous attention to detail, ensuring your facility is immaculately maintained.</p><a href="https://newimagecleaning.ca/janitorial-cleaning-services/">Explore janitorial services <svg width="18" height="18"><use href="#i-arrow"/></svg></a></div>
+        </article>
+        <article class="svc-pane" role="tabpanel" id="p4" aria-labelledby="t4">
+          <img src="images/floor-care.webp" alt="Freshly cleaned floor in a bright room" loading="lazy">
+          <div class="txt"><h3>Residential carpet cleaning services</h3><p>Refresh and revitalize your home with our professional residential carpet cleaning services in Edmonton. We use advanced techniques to remove dirt, allergens, and stains, leaving your carpets fresh, clean, and looking like new.</p><a href="https://newimagecleaning.ca/residential-carpet-cleaning/">Explore carpet cleaning <svg width="18" height="18"><use href="#i-arrow"/></svg></a></div>
+        </article>
+      </div>
+    </div>
+    <div class="svc-note rv">
+      <p>From single offices to large professional facilities, every plan is built around your schedule.</p>
+      <a class="btn btn-lime" href="https://newimagecleaning.ca/services/">Explore all services</a>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="pad">
+  <div class="wrap rev-grid">
+    <div class="rev-intro">
+      <h2 class="h2 rv">We treat your Edmonton commercial property like it’s our own.</h2>
+      <p class="lead rv">Our mission is to provide stress-free commercial cleaning services and 5-star customer satisfaction. We approach every commercial property with care and respect, providing peace of mind for Edmonton and surrounding area businesses.</p>
+      <div class="rev-ctrl">
+        <button type="button" data-dir="-1" aria-label="Previous reviews"><svg style="transform:rotate(180deg)"><use href="#i-arrow"/></svg></button>
+        <button type="button" data-dir="1" aria-label="Next reviews"><svg><use href="#i-arrow"/></svg></button>
+        <a class="btn btn-ghost" style="padding:.85rem 1.2rem" href="https://newimagecleaning.ca/reviews/">All reviews</a>
+      </div>
+    </div>
+    <div class="rev-rail" id="rail" tabindex="0" aria-label="Customer reviews">
+      <a class="rev feature" href="https://newimagecleaning.ca/review/danny-perreault/"><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><blockquote>“After having issues with other cleaning companies I called New Image commercial cleaning! Why didn’t I call them first? They were extremely professional, detailed and finally we have a consistently clean office! I would highly recommend them to anyone looking for a hassle free, well done job!”</blockquote><div class="who"><span class="av">DP</span><div><b>Danny Perreault</b><small>Commercial client</small></div></div></a>
+      <a class="rev" href="https://newimagecleaning.ca/review/all-saints-cathedral-edmonton/"><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><blockquote>“A very professional service. Our cleaner is always on time and works very hard making our place presentable to the public. New Image Commercial Cleaning Services Inc. provides us with regular communication and check-ins. A wonderful business!”</blockquote><div class="who"><span class="av">AS</span><div><b>All Saints’ Cathedral Edmonton</b><small>Church building</small></div></div></a>
+      <a class="rev lime" href="https://newimagecleaning.ca/review/evgenii-ishanov/"><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><blockquote>“I have been using New Image Commercial Cleaning Services for a few years now. Their staff are friendly and very thorough. The manager is always easy to get hold of.”</blockquote><div class="who"><span class="av">EI</span><div><b>Evgenii Ishanov</b><small>Long-term client</small></div></div></a>
+      <a class="rev" href="https://newimagecleaning.ca/review/rayyan-khan/"><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><blockquote>“We booked New Image Commercial Cleaning for carpet cleaning, Greg came and provided an excellent customer experience as well as results. Last tenants did not leave the carpets looking great, and he accommodated to all our needs.”</blockquote><div class="who"><span class="av">RK</span><div><b>Rayyan Khan</b><small>Carpet cleaning</small></div></div></a>
+      <a class="rev" href="https://newimagecleaning.ca/review/ayan-ahmed/"><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><blockquote>“Greg and his team did an amazing job! The service was outstanding, exceptional, reliable and extremely professional. The team worked really hard and did their job well. 10/10 would recommend and will definitely be using them again.”</blockquote><div class="who"><span class="av">AA</span><div><b>Ayan Ahmed</b><small>Verified customer</small></div></div></a>
+      <a class="rev feature" href="https://newimagecleaning.ca/review/asma-osman/"><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><blockquote>“Greg did a fantastic job with cleaning my carpet, I am a mother of 5 small children and he got out stains I was sure would not come out. Super professional and exceptional work, very reliable arrived right on time!”</blockquote><div class="who"><span class="av">AO</span><div><b>Asma Osman</b><small>Carpet cleaning</small></div></div></a>
+      <a class="rev" href="https://newimagecleaning.ca/review/colleen-wood/"><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><blockquote>“New Image Commercial Cleaning Services provides very professional and thorough cleaning each and every time they provide services. Highly recommend.”</blockquote><div class="who"><span class="av">CW</span><div><b>Colleen Wood</b><small>Verified customer</small></div></div></a>
+      <a class="rev lime" href="https://newimagecleaning.ca/review/carol-habashy/"><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><blockquote>“New Image Commercial Cleaning Services is a great company to work with. They do very good work.”</blockquote><div class="who"><span class="av">CH</span><div><b>Carol Habashy</b><small>Verified customer</small></div></div></a>
+      <a class="rev" href="https://newimagecleaning.ca/review/kim-dyck/"><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><blockquote>“New Image Commercial Cleaning Services provides great service. I am very happy with them.”</blockquote><div class="who"><span class="av">KD</span><div><b>Kim Dyck</b><small>Verified customer</small></div></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<section class="clients">
+  <div class="wrap clients-head">
+    <h2>Companies we work with</h2>
+    <p>With a proven track record, we’ve collaborated with various industries, establishing ourselves as a trusted ally in maintaining spotless spaces for success and well-being.</p>
+  </div>
+  <div class="logos">
+    <div class="marquee-track">
+      <span class="logo-chip">Elections Canada</span><span class="logo-chip">East Penn Canada</span><span class="logo-chip">Maxim</span><span class="logo-chip">All Saints’ Cathedral</span><span class="logo-chip">United Rentals</span><span class="logo-chip">AltaGas</span><span class="logo-chip">AY</span><span class="logo-chip">KDM Management</span><span class="logo-chip">Petro-Canada</span><span class="logo-chip">Shoppers Drug Mart</span>
+      <span class="logo-chip" aria-hidden="true">Elections Canada</span><span class="logo-chip" aria-hidden="true">East Penn Canada</span><span class="logo-chip" aria-hidden="true">Maxim</span><span class="logo-chip" aria-hidden="true">All Saints’ Cathedral</span><span class="logo-chip" aria-hidden="true">United Rentals</span><span class="logo-chip" aria-hidden="true">AltaGas</span><span class="logo-chip" aria-hidden="true">AY</span><span class="logo-chip" aria-hidden="true">KDM Management</span><span class="logo-chip" aria-hidden="true">Petro-Canada</span><span class="logo-chip" aria-hidden="true">Shoppers Drug Mart</span>
+    </div>
+  </div>
+</section>
+
+<!-- GUARANTEES -->
+<section class="pad guar">
+  <div class="wrap">
+    <div class="guar-top">
+      <div>
+        <h2 class="h2 rv">Expert commercial cleaning backed by our service guarantee.</h2>
+        <p class="rv">All of our Edmonton commercial cleaning services are backed by our satisfaction guarantee, for a quality clean you can count on.</p>
+      </div>
+      <div class="seal" aria-hidden="true">
+        <svg class="ring" viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><text><textPath href="#circ" textLength="500" lengthAdjust="spacing">SATISFACTION GUARANTEED • NEW IMAGE COMMERCIAL CLEANING • </textPath></text></svg>
+        <div class="core"><div>100%<small>guaranteed</small></div></div>
+      </div>
+    </div>
+    <div class="guar-list">
+      <div class="rv"><span class="gi"><svg><use href="#i-sparkle"/></svg></span><h3>Clean guarantee</h3><p>Our cutting-edge cleaning methods guarantee a healthy, hygienic space that fosters wellness and productivity.</p></div>
+      <div class="rv"><span class="gi"><svg><use href="#i-tag"/></svg></span><h3>Pricing guaranteed</h3><p>We provide upfront quotes so the price you pay for our cleaning services in Edmonton is never a surprise.</p></div>
+      <div class="rv"><span class="gi"><svg><use href="#i-leaf"/></svg></span><h3>Green guarantee</h3><p>Embrace a greener, cleaner office space with our eco-conscious solutions, nurturing both your team and the planet.</p></div>
+      <div class="rv"><span class="gi"><svg><use href="#i-cal"/></svg></span><h3>Scheduling guaranteed</h3><p>Our cleaning fits seamlessly into your week, keeping your space immaculate without disrupting your flow.</p></div>
+      <div class="rv"><span class="gi"><svg><use href="#i-heart"/></svg></span><h3>Customer service guaranteed</h3><p>Entrust your space to caring, skilled professionals and enjoy more harmony in your workplace.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- OWNER -->
+<section class="pad">
+  <div class="wrap">
+    <div class="owner-card rv">
+      <div class="owner-letter">
+        <h2 class="h2">Our commitment to exceptional commercial cleaning in Edmonton.</h2>
+        <p class="q">“As someone who values a strong work ethic and attention to detail, I’ve built my company with these essential qualities in mind.”</p>
+        <p>At New Image Commercial Cleaning Services Inc., we are passionate about providing exceptional cleaning services that exceed expectations. As locals, we aim to create clean, safe and healthy commercial spaces in Edmonton and the surrounding areas. We also pride ourselves on giving back to the community and providing quality jobs to employees who love their work.</p>
+        <p>To discuss customized cleaning solutions for your Edmonton business, contact me directly or request a quote online. On behalf of myself and the team of dedicated cleaning specialists at New Image Commercial Cleaning, we look forward to meeting you soon.</p>
+        <div class="sig"><span class="name">Julija Strohschein</span><small>Owner, New Image Commercial Cleaning Services</small></div>
+      </div>
+      <div class="owner-side">
+        <svg class="mini-cube" viewBox="0 0 300 220" aria-hidden="true"><polygon points="40,40 150,18 150,170 40,150" fill="#D3DB2B"/><polygon points="150,18 260,40 260,150 150,170" fill="#069CD4"/><ellipse cx="150" cy="168" rx="140" ry="34" fill="none" stroke="#A9C4D2" stroke-width="7" transform="rotate(-4 150 168)" stroke-dasharray="560 400"/></svg>
+        <h3>Talk to Julija about your space.</h3>
+        <p>Locally owned, based in Beaumont, and serving businesses across the Greater Edmonton region.</p>
+        <div class="btns">
+          <a class="btn btn-lime" href="https://newimagecleaning.ca/get-a-quote/">Request a quote online</a>
+          <a class="btn btn-ghost" href="tel:780-966-1163"><svg><use href="#i-phone"/></svg>780-966-1163</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="pad" style="padding-top:0">
+  <div class="wrap faq-grid">
+    <div class="faq-side">
+      <h2 class="h2 rv">Frequently asked questions.</h2>
+      <p class="lead rv">New Image Commercial Cleaning has been making businesses in the Greater Edmonton area shine for over 10 years. People trust us to do a great job, and that’s why we are the best choice for commercial cleaning.</p>
+      <div class="photo rv"><img src="images/church-hall.webp" alt="Clean, bright church hall with rows of chairs" loading="lazy"></div>
+      <p class="photo-cap">Offices, multifamily common areas, healthcare, education and church buildings.</p>
+    </div>
+    <div>
+      <div class="acc">
+        <details open><summary>How do you manage large-scale commercial projects or special events?<i></i></summary><div class="ans">We have over 20 years of experience cleaning <a href="https://newimagecleaning.ca/commercial-services/">commercial office space</a> and can deploy specialized teams equipped with advanced cleaning tools and project management strategies to handle large-scale projects and events efficiently.</div></details>
+        <details><summary>What are your emergency response times for urgent cleaning needs?<i></i></summary><div class="ans">Our <a href="https://newimagecleaning.ca/commercial-services/">emergency commercial cleaning services</a> are available Monday through Saturday, and we guarantee a response time of less than two hours for urgent situations. Please call us first to confirm availability.</div></details>
+        <details><summary>Can you provide references from similar businesses in our industry?<i></i></summary><div class="ans">Yes, we can provide references from a variety of industries, demonstrating our experience and reliability in handling specific <a href="https://newimagecleaning.ca/commercial-services/">commercial cleaning needs</a>.</div></details>
+        <details><summary>How do you handle cleaning in multi-tenant buildings without disrupting occupants?<i></i></summary><div class="ans">We create customized cleaning schedules that minimize disruption by coordinating with <a href="https://newimagecleaning.ca/commercial-services/">property management</a> and tenants to clean during off-peak hours.</div></details>
+        <details><summary>What specific cleaning protocols do you follow for sensitive environments like healthcare facilities?<i></i></summary><div class="ans">We adhere to stringent cleaning protocols tailored for sensitive environments such as healthcare facilities, ensuring compliance with health regulations and using hospital-grade disinfectants.</div></details>
+        <details><summary>What type of properties do you specialize in?<i></i></summary><div class="ans">We provide professional cleaning services to a variety of commercial and multifamily properties such as office space, multifamily common areas, retail, financial, healthcare, education, energy/utility, church buildings and specialty industries.</div></details>
+      </div>
+      <a class="faq-more" href="https://newimagecleaning.ca/frequently-asked-questions/">View more FAQ</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE AREA -->
+<section class="pad area">
+  <div class="wrap area-grid">
+    <div>
+      <h2 class="h2 rv">Serving Greater Edmonton from our base in Beaumont.</h2>
+      <p class="lead rv">We serve businesses in Edmonton, Leduc, Sherwood Park, Devon, Spruce Grove, Fort Saskatchewan and St. Albert.</p>
+      <ul class="towns rv" id="towns">
+        <li><a data-t="edm" href="https://newimagecleaning.ca/where-we-work/edmonton/">Edmonton</a></li>
+        <li><a data-t="led" href="https://newimagecleaning.ca/where-we-work/leduc/">Leduc</a></li>
+        <li><a data-t="shp" href="https://newimagecleaning.ca/where-we-work/sherwood-park/">Sherwood Park</a></li>
+        <li><a data-t="sta" href="https://newimagecleaning.ca/where-we-work/st-albert/">St. Albert</a></li>
+        <li><a data-t="spg" href="https://newimagecleaning.ca/where-we-work/spruce-grove/">Spruce Grove</a></li>
+        <li><a data-t="dev" href="https://newimagecleaning.ca/where-we-work/devon/">Devon</a></li>
+        <li><a data-t="fts" href="https://newimagecleaning.ca/where-we-work/fort-saskatchewan/">Ft. Saskatchewan</a></li>
+      </ul>
+    </div>
+    <svg class="map rv" viewBox="0 0 560 520" role="img" aria-label="Service area around Edmonton: St. Albert, Fort Saskatchewan, Sherwood Park, Beaumont, Leduc, Devon and Spruce Grove">
+      <circle class="ring" cx="280" cy="260" r="110"/>
+      <circle class="ring r2" cx="280" cy="260" r="210"/>
+      <line class="link" x1="280" y1="260" x2="200" y2="110"/>
+      <line class="link" x1="280" y1="260" x2="440" y2="80"/>
+      <line class="link" x1="280" y1="260" x2="445" y2="255"/>
+      <line class="link" x1="280" y1="260" x2="330" y2="395"/>
+      <line class="link" x1="280" y1="260" x2="285" y2="465"/>
+      <line class="link" x1="280" y1="260" x2="120" y2="415"/>
+      <line class="link" x1="280" y1="260" x2="80" y2="215"/>
+      <g class="town" data-t="edm"><circle class="pulse" cx="280" cy="260" r="16"/><circle class="dot" cx="280" cy="260" r="16"/><text x="304" y="252">Edmonton</text></g>
+      <g class="town" data-t="sta"><circle class="dot" cx="200" cy="110" r="10"/><text x="140" y="90">St. Albert</text></g>
+      <g class="town" data-t="fts"><circle class="dot" cx="440" cy="80" r="10"/><text x="370" y="58">Ft. Saskatchewan</text></g>
+      <g class="town" data-t="shp"><circle class="dot" cx="445" cy="255" r="10"/><text x="420" y="290">Sherwood Park</text></g>
+      <g class="town base"><circle class="dot" cx="330" cy="395" r="12" style="fill:var(--lime);stroke:var(--deep)"/><text x="352" y="395">Beaumont</text><text class="b" x="352" y="413">Our base</text></g>
+      <g class="town" data-t="led"><circle class="dot" cx="285" cy="465" r="10"/><text x="303" y="490">Leduc</text></g>
+      <g class="town" data-t="dev"><circle class="dot" cx="120" cy="415" r="10"/><text x="62" y="445">Devon</text></g>
+      <g class="town" data-t="spg"><circle class="dot" cx="80" cy="215" r="10"/><text x="30" y="190">Spruce Grove</text></g>
+    </svg>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <div class="cta-box">
+      <img src="images/office-blur.webp" alt="" loading="lazy">
+      <div>
+        <h2>See how great your business can look.</h2>
+        <p>If you want to see what New Image Commercial Cleaning can do for you, contact us and we’ll give you a free estimate.</p>
+      </div>
+      <div class="acts">
+        <a class="btn btn-lime" href="https://newimagecleaning.ca/get-a-quote/">Get your free quote now</a>
+        <a class="btn btn-ghost" href="tel:780-966-1163"><svg><use href="#i-phone"/></svg>780-966-1163</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap f-grid">
+    <div class="f-brand">
+      <a href="https://newimagecleaning.ca/" aria-label="New Image Commercial Cleaning home"><img src="images/logo-white.png" alt="New Image Commercial Cleaning Services Logo" width="450" height="150"></a>
+      <p>Delivering high-quality, trustworthy commercial cleaning and janitorial solutions across the Greater Edmonton region. Fully insured, certified, and committed to spotless standards.</p>
+      <p class="base">Base of Operations: Beaumont, AB</p>
+      <div class="accred"><small>Accreditations &amp; Memberships</small><div><span>Chamber of Commerce Member</span><span>Avetta Certified Contractor</span></div></div>
+    </div>
+    <div>
+      <h4>Primary service areas</h4>
+      <ul>
+        <li><a href="https://newimagecleaning.ca/where-we-work/edmonton/">Edmonton Cleaning Services</a></li>
+        <li><a href="https://newimagecleaning.ca/where-we-work/leduc/">Leduc Cleaning Services</a></li>
+        <li><a href="https://newimagecleaning.ca/where-we-work/sherwood-park/">Sherwood Park Cleaning</a></li>
+        <li><a href="https://newimagecleaning.ca/where-we-work/st-albert/">St. Albert Cleaning</a></li>
+        <li><a href="https://newimagecleaning.ca/where-we-work/spruce-grove/">Spruce Grove Cleaning</a></li>
+        <li><a href="https://newimagecleaning.ca/where-we-work/devon/">Devon Cleaning Services</a></li>
+        <li><a href="https://newimagecleaning.ca/where-we-work/fort-saskatchewan/">Ft. Saskatchewan</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Our services</h4>
+      <ul>
+        <li><a href="https://newimagecleaning.ca/commercial-cleaning-services/">Commercial Office Cleaning</a></li>
+        <li><a href="https://newimagecleaning.ca/janitorial-cleaning-services/">Janitorial Services</a></li>
+        <li><a href="https://newimagecleaning.ca/office-cleaning-services/">Office Cleaning</a></li>
+        <li><a href="https://newimagecleaning.ca/residential-carpet-cleaning/">Residential Carpet Cleaning</a></li>
+      </ul>
+    </div>
+    <div class="f-contact">
+      <h4>Contact information</h4>
+      <small>Phone &amp; Dispatch</small><a href="tel:780-966-1163">780-966-1163</a>
+      <small>Email Inquiries</small><a href="mailto:info@newimagecleaning.ca">info@newimagecleaning.ca</a>
+      <a class="btn btn-lime" style="margin-top:1.6rem;font-size:.95rem;display:inline-flex" href="https://newimagecleaning.ca/get-a-quote/">Request Proposal</a>
+    </div>
+  </div>
+  <div class="wrap f-bottom">
+    <span>© 2026 New Image Commercial Cleaning Services. All Rights Reserved.</span>
+    <div class="links">
+      <a href="https://newimagecleaning.ca/privacy-policy/">Privacy Policy</a>
+      <a href="https://newimagecleaning.ca/sitemap.xml">Sitemap</a>
+      <span class="credit">Design by <a href="https://cleaningdigital.ca/" target="_blank" rel="noopener">Cleaning Digital</a>.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // blade travel distance
+  var face=document.getElementById('faceR');
+  function setFw(){ if(face) face.style.setProperty('--fw', face.offsetWidth+'px'); }
+  setFw(); window.addEventListener('resize', setFw);
+
+  // header shadow
+  var hd=document.querySelector('.header');
+  window.addEventListener('scroll',function(){ hd.classList.toggle('scrolled', window.scrollY>10); },{passive:true});
+
+  // mobile menu
+  var mb=document.querySelector('.menu-btn'), mn=document.getElementById('mnav'), mx=mn.querySelector('.x');
+  function setMenu(o){ mn.classList.toggle('open',o); mn.setAttribute('aria-hidden',!o); mb.setAttribute('aria-expanded',o); document.body.style.overflow=o?'hidden':''; if(o) mx.focus(); else mb.focus(); }
+  mb.addEventListener('click',function(){ setMenu(true); });
+  mx.addEventListener('click',function(){ setMenu(false); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape' && mn.classList.contains('open')) setMenu(false); });
+
+  // service tabs
+  var tabs=[].slice.call(document.querySelectorAll('.svc-tab'));
+  function sel(t){
+    tabs.forEach(function(x){ var on=x===t; x.setAttribute('aria-selected',on); x.tabIndex=on?0:-1; document.getElementById(x.getAttribute('aria-controls')).classList.toggle('on',on); });
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){ sel(t); });
+    t.addEventListener('mouseenter',function(){ if(window.matchMedia('(hover:hover)').matches) sel(t); });
+    t.addEventListener('keydown',function(e){
+      var n=null; if(e.key==='ArrowDown'||e.key==='ArrowRight') n=tabs[(i+1)%tabs.length]; if(e.key==='ArrowUp'||e.key==='ArrowLeft') n=tabs[(i-1+tabs.length)%tabs.length];
+      if(n){ e.preventDefault(); n.focus(); sel(n); }
+    });
+  });
+
+  // reviews rail
+  var rail=document.getElementById('rail');
+  document.querySelectorAll('.rev-ctrl button').forEach(function(b){
+    b.addEventListener('click',function(){ var card=rail.querySelector('.rev'); rail.scrollBy({left:(card.offsetWidth+19)*Number(b.dataset.dir),behavior:'smooth'}); });
+  });
+
+  // map <-> town chips
+  function hl(id,on){ document.querySelectorAll('[data-t="'+id+'"]').forEach(function(el){ el.classList.toggle('hl',on); }); }
+  document.querySelectorAll('[data-t]').forEach(function(el){
+    el.addEventListener('mouseenter',function(){ hl(el.dataset.t,true); });
+    el.addEventListener('mouseleave',function(){ hl(el.dataset.t,false); });
+  });
+  document.querySelectorAll('g.town[data-t]').forEach(function(g){
+    g.addEventListener('click',function(){ var a=document.querySelector('#towns a[data-t="'+g.dataset.t+'"]'); if(a) window.location.href=a.href; });
+  });
+
+  // reveal
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(el){ io.observe(el); });
+  } else { els.forEach(function(el){ el.classList.add('in'); }); }
+})();
+</script>
+</body>
+</html>
