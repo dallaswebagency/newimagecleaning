@@ -80,40 +80,79 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .menu-btn svg{width:22px;height:22px;margin:auto}
 
 /* hero */
-.hero{position:relative;padding:3.5rem 0 0;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.02fr 1fr;gap:3rem;align-items:center}
-.hero h1{font-size:clamp(2.7rem,5.6vw,5.4rem);font-weight:850;font-stretch:70%;line-height:.93;letter-spacing:-.02em}
-.hero h1 .line{display:block;overflow:hidden}
+.hero{position:relative;padding:0;overflow:hidden}
+.hero-stage{position:relative;background:radial-gradient(90% 120% at 100% 0%,#0E4A68 0%,#0A2F44 46%,#071F2E 100%);color:#fff;padding:4.5rem 0 8.5rem;border-radius:0 0 48px 48px;overflow:hidden;isolation:isolate}
+.hero-stage .glow{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;z-index:-1;pointer-events:none}
+.hero-stage .glow.g1{width:520px;height:520px;background:var(--blue);right:-120px;top:-160px;animation:drift 14s ease-in-out infinite alternate}
+.hero-stage .glow.g2{width:420px;height:420px;background:var(--lime);left:-180px;top:-220px;opacity:.14;animation:drift 18s ease-in-out infinite alternate-reverse}
+@keyframes drift{to{transform:translate(-60px,40px) scale(1.12)}}
+.hero-stage .rings{position:absolute;inset:auto -10% -40% auto;width:85%;z-index:-1;pointer-events:none;opacity:.18}
+.hero-stage .rings ellipse{fill:none;stroke:#A9C4D2;stroke-width:1.4;stroke-dasharray:2 10}
+.hero-stage .rings ellipse:nth-child(2){animation:spin 160s linear infinite;transform-origin:center;transform-box:fill-box}
+.hero-stage .dots{position:absolute;inset:0;z-index:-1;background-image:radial-gradient(rgba(169,196,210,.16) 1.2px,transparent 1.3px);background-size:26px 26px;mask-image:linear-gradient(115deg,#000 0%,transparent 55%);-webkit-mask-image:linear-gradient(115deg,#000 0%,transparent 55%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:3rem;align-items:center}
+.live{display:inline-flex;align-items:center;gap:.7rem;padding:.5rem 1rem .5rem .6rem;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);font-size:.9rem;color:#D7E7EE;margin-bottom:1.8rem;animation:pop .7s cubic-bezier(.2,1.3,.4,1) .1s both}
+.live i{width:10px;height:10px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 0 rgba(211,219,43,.7);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(211,219,43,0)}100%{box-shadow:0 0 0 0 rgba(211,219,43,0)}}
+@keyframes pop{from{opacity:0;transform:scale(.8) translateY(10px)}to{opacity:1;transform:none}}
+.hero h1{font-size:clamp(2.6rem,4.9vw,4.9rem);font-weight:850;font-stretch:70%;line-height:.94;letter-spacing:-.02em;color:#fff}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
 .hero h1 .line>span{display:block;transform:translateY(105%);animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
 .hero h1 .line:nth-child(2)>span{animation-delay:.08s}
 .hero h1 .line:nth-child(3)>span{animation-delay:.16s}
-.hero h1 .line:nth-child(4)>span{animation-delay:.24s}
 @keyframes rise{to{transform:none}}
-.hero-lede{margin-top:1.6rem;font-size:1.2rem;color:var(--muted);max-width:34ch}
-.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
-.hero-proof{display:flex;align-items:center;gap:1rem;margin-top:2rem;font-size:.95rem;color:var(--muted)}
+.rot{display:inline-grid!important;justify-items:start;color:var(--lime);position:relative}
+.rot b{grid-area:1/1;font-weight:inherit;white-space:nowrap;opacity:0;transform:translateY(60%);clip-path:inset(0 0 100% 0);transition:opacity .5s,transform .7s cubic-bezier(.2,.8,.2,1),clip-path .7s cubic-bezier(.2,.8,.2,1)}
+.rot b.on{opacity:1;transform:none;clip-path:inset(0 0 -10% 0)}
+.rot b.out{opacity:0;transform:translateY(-50%);clip-path:inset(0 0 0 0)}
+.rot .ul{position:absolute;left:0;bottom:.02em;height:.09em;width:var(--uw,0);background:var(--blue);border-radius:4px;transition:width .7s cubic-bezier(.2,.8,.2,1) .15s}
+.hero-lede{margin-top:1.7rem;font-size:1.2rem;color:#C9DCE5;max-width:36ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2.1rem}
+.hero .btn-ghost{color:#fff}
+.hero .btn-lime{box-shadow:0 14px 30px -14px rgba(211,219,43,.8)}
+.hero-proof{display:flex;align-items:center;gap:1rem;margin-top:2.2rem;font-size:.95rem;color:#A9C4D2}
 .stars{display:flex;gap:2px;color:#E8B10E}
 .stars svg{width:18px;height:18px}
 
 /* cube visual */
-.cube{position:relative;aspect-ratio:1/1.02;max-width:620px;justify-self:end;width:100%}
+.cube-wrap{position:relative;justify-self:end;width:100%;max-width:640px;--mx:0;--my:0}
+.cube{position:relative;aspect-ratio:1/1.02;width:100%;transform:translate(calc(var(--mx)*-10px),calc(var(--my)*-10px));transition:transform .4s ease-out}
 .cube .face-l{position:absolute;left:2%;top:6%;width:30%;height:82%;background:var(--lime);clip-path:polygon(0 12%,100% 0,100% 100%,0 90%);color:#1B2A08;display:flex;flex-direction:column;justify-content:flex-end;padding:0 0 22% 12%;animation:faceIn .9s cubic-bezier(.2,.8,.2,1) .2s both}
 .cube .face-l b{font-size:clamp(2.8rem,5.2vw,5rem);font-weight:900;font-stretch:62%;line-height:.8;letter-spacing:-.03em}
 .cube .face-l span{font-size:.95rem;font-weight:600;line-height:1.25;margin-top:.7rem;max-width:11ch}
 @keyframes faceIn{from{transform:translateX(30px);opacity:0}to{transform:none;opacity:1}}
 .cube .face-r{position:absolute;left:32%;top:6%;width:66%;height:82%;clip-path:polygon(0 0,100% 12%,100% 88%,0 100%);overflow:hidden;background:#cfe3ec}
-.cube .face-r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 50%}
-.cube .fog{position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.78),rgba(226,237,242,.86));backdrop-filter:blur(6px) grayscale(.8);-webkit-backdrop-filter:blur(6px) grayscale(.8);clip-path:inset(0 0 0 0);animation:clear 2.1s cubic-bezier(.65,0,.35,1) .6s forwards}
-.cube .blade{position:absolute;top:-5%;bottom:-5%;left:0;width:14px;background:linear-gradient(var(--lime) 0 50%,var(--blue) 50% 100%);box-shadow:0 0 0 4px rgba(255,255,255,.65),0 0 40px rgba(6,156,212,.45);border-radius:8px;transform:translateX(-30px);animation:sweep 2.1s cubic-bezier(.65,0,.35,1) .6s forwards}
+.cube .face-r img{position:absolute;inset:-4%;width:108%;height:108%;object-fit:cover;object-position:40% 50%;transform:translate(calc(var(--mx)*8px),calc(var(--my)*8px));transition:transform .4s ease-out}
+.cube .face-r::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.35) 48%,transparent 60%);transform:translateX(-120%);animation:sheen 6s ease-in-out 3.2s infinite}
+@keyframes sheen{0%{transform:translateX(-120%)}35%,100%{transform:translateX(120%)}}
+.cube .fog{position:absolute;inset:0;z-index:1;background:linear-gradient(115deg,rgba(255,255,255,.8),rgba(226,237,242,.88));backdrop-filter:blur(6px) grayscale(.8);-webkit-backdrop-filter:blur(6px) grayscale(.8);animation:clear 2.1s cubic-bezier(.65,0,.35,1) .6s forwards}
+.cube .blade{position:absolute;z-index:2;top:-5%;bottom:-5%;left:0;width:14px;background:linear-gradient(var(--lime) 0 50%,var(--blue) 50% 100%);box-shadow:0 0 0 4px rgba(255,255,255,.65),0 0 40px rgba(6,156,212,.6);border-radius:8px;transform:translateX(-30px);animation:sweep 2.1s cubic-bezier(.65,0,.35,1) .6s forwards}
 @keyframes clear{to{clip-path:inset(0 0 0 100%)}}
 @keyframes sweep{0%{transform:translateX(-30px);opacity:1}92%{opacity:1}100%{transform:translateX(calc(var(--fw) + 10px));opacity:0}}
 .cube .orbit{position:absolute;left:-4%;right:-2%;bottom:-3%;height:28%;pointer-events:none}
-.cube .orbit ellipse{fill:none;stroke:var(--graphite);stroke-width:9;stroke-linecap:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.4s ease .9s forwards;opacity:.9}
+.cube .orbit ellipse{fill:none;stroke:#A9C4D2;stroke-width:9;stroke-linecap:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.4s ease .9s forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
-@keyframes pop{from{opacity:0;transform:scale(.7) translateY(20px)}to{opacity:1;transform:none}}
+.fc{position:absolute;z-index:3;background:rgba(255,255,255,.96);color:var(--ink);border-radius:18px;box-shadow:0 26px 50px -24px rgba(0,0,0,.6);transform:translate(calc(var(--mx)*18px),calc(var(--my)*18px));transition:transform .5s ease-out}
+.fc>div{animation:pop .8s cubic-bezier(.2,1.3,.4,1) both}
+.fc-review{right:-2%;top:-2%;width:250px;padding:1rem 1.1rem}
+.fc-review>div{animation-delay:2.6s}
+.fc-review p{font-size:.95rem;font-weight:600;line-height:1.35;margin:.45rem 0 .5rem}
+.fc-review small{color:var(--muted);font-size:.8rem}
+.fc-chip{display:flex}
+.fc-chip>div{display:flex;align-items:center;gap:.65rem;padding:.7rem 1rem .7rem .7rem}
+.fc-chip span.i{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--mist);color:var(--blue-ink);flex:none}
+.fc-chip span.i svg{width:20px;height:20px}
+.fc-chip b{font-size:.92rem;line-height:1.2;font-stretch:92%}
+.fc-eco{left:-12%;top:20%;transform:translate(calc(var(--mx)*24px),calc(var(--my)*24px))}
+.fc-eco>div{animation-delay:2.85s}
+.fc-staff{right:-3%;bottom:16%;transform:translate(calc(var(--mx)*14px),calc(var(--my)*14px))}
+.fc-staff>div{animation-delay:3.1s}
+.fc-eco,.fc-staff{animation:bob 5s ease-in-out infinite}
+@keyframes bob{50%{margin-top:-8px}}
+.fc-staff{animation-delay:1.2s}
 
 /* promise strip */
-.promise{margin-top:3.5rem;background:var(--card);border:1px solid var(--line);border-radius:26px;display:grid;grid-template-columns:repeat(4,1fr);position:relative;z-index:2}
+.promise{margin-top:-4.5rem;box-shadow:0 30px 60px -36px rgba(10,47,68,.55);background:var(--card);border:1px solid var(--line);border-radius:26px;display:grid;grid-template-columns:repeat(4,1fr);position:relative;z-index:2}
 .promise div{padding:1.4rem 1.5rem;display:flex;gap:.9rem;align-items:flex-start}
 .promise div+div{border-left:1px solid var(--line)}
 .promise .ic{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--mist);color:var(--blue-ink)}
@@ -365,7 +404,8 @@ section{position:relative}
   .nav,.head-phone{display:none}
   .menu-btn{display:grid}
   .hero-grid,.why-grid,.svc,.svc-head,.rev-grid,.faq-grid,.area-grid,.owner-card,.guar-top{grid-template-columns:1fr}
-  .cube{justify-self:center;max-width:560px}
+  .cube-wrap{justify-self:center;max-width:540px;margin-top:1rem}
+  .hero-stage{padding:3rem 0 7.5rem}
   .why-photo,.rev-intro{position:relative;top:0}
   .why-photo .tag{right:1rem}
   .promise{grid-template-columns:1fr 1fr}
@@ -396,6 +436,13 @@ section{position:relative}
   .cube .face-l{padding:0 0 22% 9%}
   .cube .face-l span{font-size:.72rem}
   .cube .face-l b{font-size:2.4rem}
+  .fc-review{width:180px;right:2%;top:-8%;padding:.7rem .8rem}
+  .fc-review p{font-size:.8rem}
+  .fc-eco{left:0;top:14%}
+  .fc-staff{right:2%;bottom:6%}
+  .fc-chip b{font-size:.78rem}
+  .fc-chip span.i{width:28px;height:28px}
+  .hero-stage{border-radius:0 0 32px 32px}
   .svc-panel{min-height:440px}
   .seal{width:150px;height:150px}
 }
@@ -503,36 +550,47 @@ section{position:relative}
 <main>
 <!-- HERO -->
 <section class="hero">
-  <div class="wrap">
-    <div class="hero-grid">
-      <div>
-        <h1>
-          <span class="line"><span>The most reliable</span></span>
-          <span class="line"><span>Edmonton cleaning</span></span>
-          <span class="line"><span>company for commercial</span></span>
-          <span class="line"><span>workspaces.</span></span>
-        </h1>
-        <p class="hero-lede">Custom cleaning solutions for offices, retail and more. Book your free estimate.</p>
-        <div class="hero-actions">
-          <a class="btn btn-blue" href="https://newimagecleaning.ca/get-a-quote/">Get your free quote today <svg><use href="#i-arrow"/></svg></a>
-          <a class="btn btn-ghost" href="tel:780-966-1163"><svg><use href="#i-phone"/></svg>780-966-1163</a>
+  <div class="hero-stage" id="heroStage">
+    <div class="glow g1"></div><div class="glow g2"></div><div class="dots"></div>
+    <svg class="rings" viewBox="0 0 900 500" aria-hidden="true"><ellipse cx="450" cy="250" rx="440" ry="150" transform="rotate(-8 450 250)"/><ellipse cx="450" cy="250" rx="340" ry="110" transform="rotate(-8 450 250)"/><ellipse cx="450" cy="250" rx="240" ry="72" transform="rotate(-8 450 250)"/></svg>
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="live"><i></i>Emergency response in under 2 hours, Monday to Saturday</p>
+          <h1>
+            <span class="line"><span>The most reliable</span></span>
+            <span class="line"><span>Edmonton cleaning company for</span></span>
+            <span class="line"><span class="rot" id="rot" aria-live="off"><b class="on">commercial workspaces.</b><b>offices.</b><b>retail stores.</b><b>medical facilities.</b><b>government offices.</b><i class="ul"></i></span></span>
+          </h1>
+          <p class="hero-lede">Custom cleaning solutions for offices, retail and more. Book your free estimate.</p>
+          <div class="hero-actions">
+            <a class="btn btn-lime" href="https://newimagecleaning.ca/get-a-quote/">Get your free quote today <svg><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-ghost" href="tel:780-966-1163"><svg><use href="#i-phone"/></svg>780-966-1163</a>
+          </div>
+          <div class="hero-proof">
+            <div class="stars" aria-label="5 star reviews"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+            <span>Trusted by businesses across Greater Edmonton</span>
+          </div>
         </div>
-        <div class="hero-proof">
-          <div class="stars" aria-label="5 star reviews"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
-          <span>Trusted by businesses across Greater Edmonton</span>
+        <div class="cube-wrap" id="cubeWrap" aria-hidden="true">
+          <div class="cube">
+            <div class="face-l"><b>20+</b><span>years of commercial cleaning</span></div>
+            <div class="face-r" id="faceR">
+              <img src="images/hero-office-corridor.webp" alt="" fetchpriority="high">
+              <div class="fog"></div>
+              <div class="blade"></div>
+            </div>
+            <svg class="orbit" viewBox="0 0 640 190" preserveAspectRatio="none"><ellipse cx="320" cy="95" rx="305" ry="78" transform="rotate(-4 320 95)"/></svg>
+          </div>
+          <div class="fc fc-review"><div><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><p>“Finally we have a consistently clean office!”</p><small>Danny Perreault</small></div></div>
+          <div class="fc fc-chip fc-eco"><div><span class="i"><svg><use href="#i-leaf"/></svg></span><b>Eco-friendly<br>products</b></div></div>
+          <div class="fc fc-chip fc-staff"><div><span class="i"><svg><use href="#i-shield"/></svg></span><b>Trained, uniformed<br>&amp; vetted staff</b></div></div>
         </div>
-      </div>
-      <div class="cube" aria-hidden="true">
-        <div class="face-l"><b>20+</b><span>years of commercial cleaning</span></div>
-        <div class="face-r" id="faceR">
-          <img src="images/hero-office-corridor.webp" alt="" fetchpriority="high">
-          <div class="fog"></div>
-          <div class="blade"></div>
-        </div>
-        <svg class="orbit" viewBox="0 0 640 190" preserveAspectRatio="none"><ellipse cx="320" cy="95" rx="305" ry="78" transform="rotate(-4 320 95)"/></svg>
       </div>
     </div>
+  </div>
 
+  <div class="wrap">
     <div class="promise">
       <div><span class="ic"><svg><use href="#i-badge"/></svg></span><p><b>100% satisfaction guarantee</b><small>Your business, our priority</small></p></div>
       <div><span class="ic"><svg><use href="#i-leaf"/></svg></span><p><b>Eco-friendly &amp; safe products</b><small>For a healthier workspace</small></p></div>
@@ -832,6 +890,30 @@ section{position:relative}
   var face=document.getElementById('faceR');
   function setFw(){ if(face) face.style.setProperty('--fw', face.offsetWidth+'px'); }
   setFw(); window.addEventListener('resize', setFw);
+
+
+  // hero rotating word
+  var rot=document.getElementById('rot');
+  var still2=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(rot){
+    var words=[].slice.call(rot.querySelectorAll('b')), wi=0, ul=rot.querySelector('.ul');
+    function sizeUl(){ ul.style.setProperty('--uw', words[wi].offsetWidth+'px'); rot.style.setProperty('--uw', words[wi].offsetWidth+'px'); }
+    setTimeout(sizeUl,1100); window.addEventListener('resize',sizeUl);
+    if(!still2){
+      setInterval(function(){
+        var cur=words[wi]; cur.classList.remove('on'); cur.classList.add('out');
+        setTimeout(function(){ cur.classList.remove('out'); },700);
+        wi=(wi+1)%words.length; words[wi].classList.add('on'); rot.style.setProperty('--uw','0px');
+        setTimeout(sizeUl,250);
+      },2600);
+    }
+  }
+  // hero parallax
+  var stage=document.getElementById('heroStage'), cw=document.getElementById('cubeWrap');
+  if(stage && cw && !still2 && window.matchMedia('(hover:hover)').matches){
+    stage.addEventListener('mousemove',function(e){ var r=stage.getBoundingClientRect(); cw.style.setProperty('--mx',((e.clientX-r.left)/r.width-.5)*2); cw.style.setProperty('--my',((e.clientY-r.top)/r.height-.5)*2); });
+    stage.addEventListener('mouseleave',function(){ cw.style.setProperty('--mx',0); cw.style.setProperty('--my',0); });
+  }
 
   // header shadow
   var hd=document.querySelector('.header');
